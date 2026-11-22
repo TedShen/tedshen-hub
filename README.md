@@ -28,4 +28,6 @@ npm run build    # 產出到 dist/
 
 ## 作業紀錄（新的加在最上面）
 
+- 2026-11-22：學 houseguide.ai 的技術做法。新增 `/llms.txt`（給 AI 助理看的身分摘要，帳號取自 consts.ts 正本）、`/version.json`（commit 編號與建置時間）；Person 正本 knowsAbout 補三站實際有寫的主題（LINE 官方帳號串接、Google Apps Script、流程自動化、危老都更、公辦都更、保單健檢）。`npm run build` 通過。
+
 - 2026-11-12：準備搬到 Cloudflare Pages。新增 `.node-version`（22）與 `src/pages/404.astro`（Cloudflare Pages 沒有 404.html 時，任何網址都會回首頁內容，等於 soft 404）。部署尚未切換，GitHub Pages 照常。

@@ -18,7 +18,8 @@ const personSchema = {
   image: abs(PERSON.image),
   url: SITE_URL,
   email: EMAIL,
-  knowsAbout: ['軟體開發', '機器視覺', '工業自動化', '資安軟體', '系統串接', '網站開發', '財務規劃', '資產活化', '保險規劃'],
+  // 三條線的主題都列在這裡（Person 正本），Google 與 AI 助理靠它判斷這個人專精什麼；只列各站上真的有寫的主題
+  knowsAbout: ['軟體開發', '機器視覺', '工業自動化', '資安軟體', '系統串接', '網站開發', 'LINE 官方帳號串接', 'Google Apps Script', '流程自動化', '財務規劃', '資產活化', '危老都更', '公辦都更', '保險規劃', '保單健檢'],
   sameAs: PERSON.sameAs,
 };
 const websiteSchema = {
